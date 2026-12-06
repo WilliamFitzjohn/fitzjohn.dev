@@ -109,7 +109,14 @@
     padding: 1rem;
 }
 .site-navigation a{
-    color: var(--highlight-colour);
+    color: #8a8a8a;
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+.site-navigation a:hover,
+.site-navigation a:focus-visible{
+    color: #bdbdbd;
+    text-decoration: underline;
 }
 
 /* https://stackoverflow.com/questions/2310734/how-to-make-html-text-unselectable */
