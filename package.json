@@ -1,0 +1,68 @@
+{
+  "name": "fitzjohn.dev",
+  "version": "0.1.0",
+  "private": true,
+  "homepage": "https://fitzjohn.dev",
+  "dependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.14",
+    "bootstrap": "^5.3.9",
+    "js-yaml": "^5.5.1",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "^18.3.1",
+    "react-icons": "^4.12.0",
+    "react-router-dom": "7.18.7",
+    "web-vitals": "^2.1.4"
+  },
+  "overrides": {
+    "postcss": "^8.5.24",
+    "nth-check": "^2.1.1",
+    "serialize-javascript": "^7.0.7",
+    "uuid": "^11.1.1",
+    "underscore": "^1.13.8"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build && node scripts/prerender.cjs",
+    "check:build": "node scripts/check-build.cjs",
+    "icons": "node scripts/icons.cjs",
+    "test": "react-scripts test",
+    "test:ci": "react-scripts test --watchAll=false --runInBand",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "jest": {
+    "moduleNameMapper": {
+      "^react-router/dom$": "<rootDir>/node_modules/react-router/dist/development/dom-export.js"
+    }
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "eslint-plugin-jest": "^25.7.0",
+    "esbuild": "^0.28.2",
+    "sharp": "^0.35.6",
+    "react-scripts": "^5.0.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

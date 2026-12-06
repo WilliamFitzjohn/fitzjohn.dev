@@ -1,0 +1,21 @@
+{
+  "short_name": "Fitzjohn",
+  "name": "William Fitzjohn's Portfolio",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#FFF500",
+  "background_color": "#151515"
+}
