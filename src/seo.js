@@ -12,7 +12,7 @@ export const pages = [
         path: '/projects/',
         name: 'Projects',
         title: 'Projects | William Fitzjohn',
-        description: 'Explore William Fitzjohn\'s software projects, including browser tools, RFP Gator, Fitzjohn Weddings, TwitchAlert, and web applications.',
+        description: 'Explore William Fitzjohn\'s software projects, including browser tools, Contour drainage maps, RFP Gator, Fitzjohn Weddings, TwitchAlert, and web applications.',
         type: 'CollectionPage'
     },
     {

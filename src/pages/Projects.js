@@ -69,6 +69,13 @@ function Projects() {
                     onOpen={() => { window.location.href = '/tools/'; }}
                     />
                 <Project 
+                    img='ContourLogo.png'
+                    name='Contour'
+                    tools='AWS, CI/CD, SEO'
+                    desc='Ontario drainage maps and LiDAR hydrology tools for property owners. Developed by Max; I handle the cloud engineering, AWS deployment, and SEO.'
+                    link='https://contour.drainos.ca/'
+                    />
+                <Project 
                     img='fitzjohnweddings.png'
                     name='Fitzjohn Weddings'
                     tools='Svelte, Nginx, Docker, Amazon S3'
