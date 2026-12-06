@@ -9,7 +9,6 @@
 }
 
 .project-container:hover{
-    transform: translateY(-4px);
     border-color: color-mix(in srgb, var(--highlight-colour) 48%, transparent);
     box-shadow: 0 10px 26px rgba(0, 0, 0, 0.26);
 }
@@ -28,7 +27,8 @@
     filter: grayscale(100%);
     transition: filter 0.2s ease, transform 0.2s ease;
 }
-.project-container img:hover{
+.project-container:hover img,
+.project-container:focus-within img{
     filter: none;
     transform: scale(1.03);
 }
@@ -43,18 +43,22 @@
     justify-content: space-between;
 }
 .project-link{
-    text-decoration:underline transparent;
-    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: inherit;
+    text-decoration: underline transparent;
+    text-underline-offset: 0.2em;
+    transition: text-decoration-color 0.2s ease;
 }
-.project-link h3{
-    color: white !important;
-    letter-spacing: 0.03em;
-}
-.project-link h3:hover{
-    color: var(--highlight-colour) !important;
-}
-.project-container:hover .project-link{
+.project-link:hover,
+.project-link:focus-visible{
+    color: inherit;
     text-decoration-color: var(--highlight-colour);
+}
+.project-link-icon{
+    flex-shrink: 0;
+    font-size: 0.85em;
 }
 .project-header h3{
     color:var(--highlight-colour);

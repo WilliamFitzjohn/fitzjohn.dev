@@ -1,5 +1,5 @@
 .body-container {
-    height: 100%;
+    flex: 1 0 auto;
     width: 100%;
     padding-top: 25px;
     position: relative;
@@ -99,6 +99,7 @@
 }
 
 .site-navigation{
+    flex-shrink: 0;
     position: relative;
     z-index: 3;
     display: flex;

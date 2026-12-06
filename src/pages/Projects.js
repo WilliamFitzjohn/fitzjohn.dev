@@ -61,19 +61,19 @@ function Projects() {
             </section>
             <section className='content-container projects-container'>
                 <Project 
+                    img='ContourLogo.png'
+                    name='Contour Hydrology Tools'
+                    tools='AWS Cognito, CloudFront, CloudFormation, SEO'
+                    desc='LiDAR hydrology tools and mapping for property owners. Handling the AWS deployment and advising on product development.'
+                    link='https://contour.drainos.ca/'
+                    />
+                <Project 
                     img='WireguardQRLogo.png'
                     name='Fitzjohn Tools'
                     tools='React, Web Crypto, Browser-only'
                     desc='A set of privacy-focused utilities that run entirely in your browser: WireGuard QR, random strings, and file hashing.'
                     link='/tools/'
                     onOpen={() => { window.location.href = '/tools/'; }}
-                    />
-                <Project 
-                    img='ContourLogo.png'
-                    name='Contour'
-                    tools='AWS, CI/CD, SEO'
-                    desc='Ontario drainage maps and LiDAR hydrology tools for property owners. Developed by Max; I handle the cloud engineering, AWS deployment, and SEO.'
-                    link='https://contour.drainos.ca/'
                     />
                 <Project 
                     img='fitzjohnweddings.png'

@@ -1,4 +1,5 @@
 import React, { Component } from "react";
+import { BsLink45Deg } from 'react-icons/bs';
 import './styles/Project.css'
 
 class Project extends Component{
@@ -20,23 +21,24 @@ class Project extends Component{
         }
     }
 
-    getLink(){
-        if(this.onOpen != null){
-            return(
-                <a href={this.link} className="project-link" onClick={(event) => event.stopPropagation()}>
-                    <h3 className="unselectable">open</h3>
-                </a>
-            );
-        }
+    getTitle(){
         if(this.link == null){
-            return null;
-        }else{
-            return(
-                <a href={this.link} target='_blank' rel='noreferrer' className="project-link">
-                    <h3 className="unselectable">link</h3>
-                </a>
-            );
+            return <h3>{this.name}</h3>;
         }
+        const external = this.onOpen == null;
+        return(
+            <h3>
+                <a
+                    href={this.link}
+                    className="project-link"
+                    {...(external ? { target: '_blank', rel: 'noreferrer' } : {})}
+                    onClick={(event) => event.stopPropagation()}
+                >
+                    {this.name}
+                    <BsLink45Deg className="project-link-icon" aria-hidden="true" />
+                </a>
+            </h3>
+        );
     }
 
     render(){
@@ -52,8 +54,7 @@ class Project extends Component{
                 {this.getImg()}
                 <div>
                     <div className="project-header">
-                        <h3>{this.name}</h3>
-                        {this.getLink()}
+                        {this.getTitle()}
                     </div>
                     <p className="project-sub">{this.tools}</p>
                     <p className="project-desc">{this.desc}</p>
